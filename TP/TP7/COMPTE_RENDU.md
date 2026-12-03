@@ -238,10 +238,11 @@ L'image est publiée sur ghcr.io par un tag `v*` (seulement après des tests ver
 
 ## 8. Le rendu Git
 
-- Lien de la pull request : https://github.com/eyahaf2/maintai-tp7/pull/1 (sprints 1 et 2), puis https://github.com/eyahaf2/maintai-tp7/pull/2 (version 0.5.1) et la pull request de rendu (compte rendu, ADR 006, captures)
-- La CI est verte sur la pull request : oui
-- Le tag `tp7` existe sur GitHub : (à confirmer après la fusion de la pull request de rendu)
+- Lien de la pull request : https://github.com/eyahaf2/maintai-tp7/pull/3 (rendu : compte rendu, ADR 006, captures). Sprints 1 et 2 : https://github.com/eyahaf2/maintai-tp7/pull/1 ; version 0.5.1 : https://github.com/eyahaf2/maintai-tp7/pull/2
+- La CI est verte sur la pull request : oui (`ci / test` et `ci / image` réussis sur la pull request de rendu)
+- Le tag `tp7` existe sur GitHub : oui (avec les tags `v0.5.0` et `v0.5.1` de la publication des images)
 - `git status` avant le commit : `.env`, `models/`, `logs/` ou `data/*.csv` apparaissaient-ils ? non (dossier de dépôt préparé sans ces fichiers, et `.gitignore` les exclut)
+- Relecture : je travaille dans mon propre dépôt, sans second relecteur pour le moment ; la relecture par un camarade reste à faire si le professeur l'exige.
 
 ## 9. Ce qui reste flou
 
